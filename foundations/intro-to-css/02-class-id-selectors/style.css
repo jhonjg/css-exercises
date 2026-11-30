@@ -1,11 +1,12 @@
 /* Add CSS Styling */
 .odd-number {
-background-color: rgb(158, 97, 107);
-font-family: verdana, "dejaVu sans", sans-serif;
+    background-color: rgb(250, 181, 241);
+    font-family: Verdana, "dejaVu Sans", sans-serif;
 }
 
 #number-2 {
-color: #0000ff; font-size: 36px;
+    color: #0000ff;
+    font-size: 36px;
 }
 
 .number-3 {
@@ -13,7 +14,7 @@ color: #0000ff; font-size: 36px;
 }
 
 #number-4 {
-    background-color: rgb(70, 155, 70);
+    background-color: rgb(197, 241, 197);
     font-size: 24px;
     font-weight: bold;
 }
